@@ -1,0 +1,41 @@
+{
+  "documents": [],
+  "tables_parsed": [],
+  "tables_source_info": [],
+  "images": [
+    {
+      "original_name": "swing-automatic-doors",
+      "file_name": "swing-automatic-doors.png",
+      "file_path": "/workspace/airteknics_landing/public/images/swing-automatic-doors.png",
+      "rel_path": "images/swing-automatic-doors.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "automatic-swing-doors",
+      "file_name": "automatic-swing-doors.png",
+      "file_path": "/workspace/airteknics_landing/public/images/automatic-swing-doors.png",
+      "rel_path": "images/automatic-swing-doors.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "airteknics-sliding-doors",
+      "file_name": "airteknics-sliding-doors.png",
+      "file_path": "/workspace/airteknics_landing/public/images/airteknics-sliding-doors.png",
+      "rel_path": "images/airteknics-sliding-doors.png",
+      "file_type": "png",
+      "category": "images"
+    }
+  ],
+  "summary": {
+    "total_files": 3,
+    "by_category": {
+      "documents": 0,
+      "tables_parsed": 0,
+      "tables_source_info": 0,
+      "images": 3
+    },
+    "processing_time": null
+  }
+}
